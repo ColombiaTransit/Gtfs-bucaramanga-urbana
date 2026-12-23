@@ -1,0 +1,46 @@
+route_id,agency_id,short_name,name,color
+1,unitransa,1,Galán - Modelo - Centro - UIS,1565C0
+2,unitransa,2,Buenavista - Morrorico - Carrera 15 - Cristal Bajo,1565C0
+3,unitransa,3,Buenavista - Carrera 33 - Cacique - Provenza - Cristal Bajo,1565C0
+4,unitransa,4,La Joya - San Mateo - Don Bosco,1565C0
+5,unitransa,5,Carrizal - Calle 45 - Cabecera - Campanazo,1565C0
+7,cotrander,7,Limoncito - Carrera 33 - UIS,C62828
+9,unitransa,9,Trinidad - Terrazas - Quebradaseca - San Miguel,1565C0
+10,unitransa,10,Reposo - Real de Minas - Quinta Estrella,1565C0
+11,unitransa,11,Mirador de Arenales - Rincón de Girón - Carrera 33 - UIS,1565C0
+13,unitransa,13,La Feria - San Mateo,1565C0
+14,transcolombia,14,Puente Tierra - Centro - Carrera 33 - Ciudad Valencia,2E7D32
+15,transcolombia,15,Bosconia - Centro - Real de Minas - La Ladrillera,2E7D32
+16,unitransa,16,Hamacas - Carrera 33 - Reposo,1565C0
+17,transcolombia,17,Café Madrid - Centro - Inem - Luz de Salvación,2E7D32
+21,transcolombia,21,Colorados - Carrera 33 - Real de Minas - Estoraques,2E7D32
+22,cotrander,22,María Paz - Centro,C62828
+23,transcolombia,23,Villa Rosa - Centro - Real de Minas - Porvenir,2E7D32
+24,transcolombia,24,Colorados - Centro - Real de Minas - Estoraques,2E7D32
+25,cotrander,25,Betania - Real de Minas - Inem - Fosunab,C62828
+26,cotrander,26,Cumbre - El Carmen - Carrera 33 - UIS,C62828
+27,lusitania,27,Caracolí - Carretera Antigua - Carrera 33 - Centro,EF6C00
+28,lusitania,28,Laureles - Reposo - Carretera Antigua - Centro,EF6C00
+28A,lusitania,28A,Cumbre - Reposo - Carrera 36,EF6C00
+30,transgiron,30,Mirador de Arenales - Poblado - Centro - Carrera 22,6A1B9A
+31,transgiron,31,Bahondo - Poblado - Carrera 33,6A1B9A
+32,transgiron,32,Bellavista - Poblado - Real de Minas - UIS,6A1B9A
+33,cotrander,33,Caracolí - Carrera 33 - Centro - Campo Hermoso,C62828
+34,unitransa,34,Bahondo - Poblado - Calle 45 - Carrera 33,1565C0
+36,cotrander,36,González Chaparro - Cacique - Carrera 33 - UIS,C62828
+37,metropolitana,37,Brisas del Campo - Rincón de Girón - UIS,00838F
+39,oriental,39,Brisas del Campo - Rincón de Girón - Real de Minas - UIS,AD1457
+40,cootragas,40,La Campiña - Poblado - Carrera 33,558B2F
+41,lusitania,41,Caracolí - Transversal Oriental - Carrera 21 - Centro,EF6C00
+43,oriental,43,La Meseta - Poblado - Real de Minas - Carrera 33,AD1457
+44,sanjuan,44,Floridablanca - Terminal - Girón,4E342E
+45,sanjuan,45,Brisas del Campo - Poblado - Real de Minas - Carrera 36,4E342E
+48,sanjuan,48,Floridablanca - Malpaso - Girón,4E342E
+49,transpiedecuesta,49,Piedecuesta - Anillo Vial - Girón - Puente Tierra,283593
+50,sancarlos,50,Piedecuesta - Floridablanca - Carretera Antigua - Carrera 33,00695C
+51,transpiedecuesta,51,Piedecuesta - Floridablanca - Carretera Antigua - Carrera 21,283593
+52,transpiedecuesta,52,Paseo del Puente - Carrera 21 - UIS,283593
+53,transpiedecuesta,53,Nueva Colombia - Carrera 21 - UIS,283593
+54,transpiedecuesta,54,Nueva Colombia - De La Cuesta - Centro - Valle Verde,283593
+55,sancarlos,55,Intra - Molino - Centro - Españolita,00695C
+56,transpiedecuesta,56,La Feria - Zafiro - Carrera 21 - UIS,283593

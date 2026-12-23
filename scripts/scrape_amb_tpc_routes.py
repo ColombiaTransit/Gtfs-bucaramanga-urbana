@@ -93,11 +93,11 @@ def extract_kml(routes, out):
             item.update(status="failed",error=str(exc)[:400])
         results.append(item)
         time.sleep(0.25)
-    (out/"kml_manifest.json").write_text(json.dumps(results,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+    (out/"kml_manifest.json").write_text(json.dumps(results,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     return results
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument("--output",default="data/sources/amb_tpc_routes");ap.add_argument("--html");args=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument("--output",default="research/amb_tpc_routes");ap.add_argument("--html");args=ap.parse_args()
     out=Path(args.output);out.mkdir(parents=True,exist_ok=True)
     if args.html:raw=Path(args.html).read_bytes()
     else:
@@ -116,7 +116,7 @@ def main():
             "iframe_count":len(soup.find_all("iframe")),
             "body_preview":clean(soup.get_text(" ",strip=True))[:1200],
         }
-        (out/"failure_diagnostics.json").write_text(json.dumps(diagnostic,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+        (out/"failure_diagnostics.json").write_text(json.dumps(diagnostic,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         print(json.dumps(diagnostic,ensure_ascii=False,indent=2))
         raise RuntimeError("No routes parsed; raw runner HTML archived for diagnosis")
     (out/"source_page.html").write_bytes(raw)
